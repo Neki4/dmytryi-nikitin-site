@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Websites for Irish Business</title>
+<meta name="description" content="Websites, Google Ads and AI assistants for small businesses across Ireland. Fixed price, live in weeks, and you deal directly with the person building it.">
+<meta name="author" content="Dmytryi Nikitin">
+<meta name="theme-color" content="#2440f0">
+<!-- Link previews (email, WhatsApp, LinkedIn). When the domain is known, make og:image an absolute URL and add og:url. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dmytryi Nikitin · Web design">
+<meta property="og:title" content="Websites that bring Irish small businesses more calls">
+<meta property="og:description" content="Websites, Google Ads and AI assistants. Fixed price, live in weeks, and you deal directly with me. Based in Bray, working across Ireland.">
+<meta property="og:image" content="img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_IE">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/me-face.jpg">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+/* VOICE  уверенный частный мастер: просто, конкретно, без агентского жаргона
+   IDEA   витрина мастерской: на прилавке рабочий сайт клиента, к которому приходят заявки
+   PICTURE ноутбук и телефон с сайтом сантехника и всплывающими карточками «Новая заявка»
+   COLOUR тёплый белый, чернила, кобальт #2440f0 полями во всю ширину, коралл #ff5b3a для действий
+   TYPE   Onest 800 для заголовков + Golos Text для текста (оба с кириллицей)
+   LAYOUT ноутбук: заголовок слева сверху, сцена справа на кобальтовом поле; телефон: заголовок, сцена, кнопка */
+:root{color-scheme:light dark;
+--bg:light-dark(#fbfaf7,#0e1120);--ink:light-dark(#14161f,#eef0f8);--mute:light-dark(#5a5f70,#a3a9bf);
+--blue:light-dark(#2440f0,#3d57ff);--blue2:light-dark(#1a2fc0,#2a3fd6);--onblue:#ffffff;
+--coral:light-dark(#ff5b3a,#ff6e50);--card:light-dark(#ffffff,#171b2e);--line:light-dark(#e4e2dc,#262b44);
+--soft:light-dark(#eef0ff,#161b36);--ok:light-dark(#11865a,#3fcf94)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Golos Text",system-ui,sans-serif;overflow-x:clip}
+img,svg{max-width:100%}
+h1,h2,h3{font-family:Onest,system-ui,sans-serif;line-height:1.06;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,4.3vw,58px);font-weight:800}
+h2{font-size:clamp(30px,3.6vw,44px);font-weight:800;margin-bottom:14px}
+h3{font-size:21px;font-weight:700;margin-bottom:8px}
+p{margin:0 0 12px;max-width:62ch}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(48px,6vw,96px);padding-inline:max(5vw,16px)}
+.lead{font-size:19px;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 24px;border-radius:999px;font:600 17px "Golos Text",sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}.btn:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.btn.pri{background:var(--coral);color:#fff}
+.btn.sec{border-color:currentColor;background:transparent;color:inherit}
+.draft{background:var(--ink);color:var(--bg);font-size:14px;text-align:center;padding:8px 16px}
+/* header */
+header.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px;padding-inline:max(5vw,16px);max-width:1340px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:10px;font:800 19px Onest,sans-serif;text-decoration:none}
+.logo i{width:34px;height:34px;border-radius:10px;background:var(--blue);display:grid;place-items:center;color:#fff;font-style:normal;font-size:16px}
+.bar nav{display:flex;gap:22px;font-size:15px}.bar nav a{text-decoration:none;color:var(--mute)}.bar nav a:hover{color:var(--ink)}
+.bar .btn{min-height:44px;padding:0 18px;font-size:15px}
+@media(max-width:900px){.bar nav{display:none}}
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,64px);align-items:center}
+.hero h1{margin-bottom:20px}
+.hero .lead{margin-bottom:28px}
+.acts{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.under{font-size:14px;color:var(--mute);margin-top:14px}
+.me{display:flex;align-items:center;gap:14px;margin-top:30px;padding-top:22px;border-top:1px solid var(--line)}
+.ava{width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--coral));flex:none;display:grid;place-items:center;color:#fff;font:800 20px Onest,sans-serif}
+.me p{margin:0;font-size:15px;color:var(--mute)}.me b{color:var(--ink)}
+.stage{background:var(--blue);border-radius:28px;position:relative;aspect-ratio:1.08;overflow:hidden}
+.stage svg{position:absolute;inset:0;width:100%;height:100%}
+.ping{animation:pop 6s ease-in-out infinite}
+.ping.b{animation-delay:2s}.ping.c{animation-delay:4s}
+@keyframes pop{0%,8%{opacity:0;transform:translateY(14px)}14%,80%{opacity:1;transform:none}92%,100%{opacity:0}}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:clamp(40px,5vw,64px);border-top:2px solid var(--ink)}
+.facts div{padding:16px 16px 0 0}
+.facts b{display:block;font:800 clamp(28px,3.4vw,40px)/1 Onest,sans-serif;letter-spacing:-.02em;white-space:nowrap}
+.facts span{font-size:15px;color:var(--mute)}
+@media(max-width:980px){.hero{grid-template-columns:1fr}.stage{aspect-ratio:1.25;max-width:640px}}
+@media(max-width:860px){.facts{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:18px}}
+/* audit */
+.blue{background:var(--blue);color:var(--onblue)}
+.blue .lead,.blue p{color:color-mix(in srgb,#fff 82%,transparent)}
+.audit{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.browser{background:#fff;color:#14161f;border-radius:18px;overflow:hidden;box-shadow:0 20px 0 -6px var(--blue2)}
+.bhead{display:flex;gap:6px;align-items:center;padding:12px 14px;background:#eceef6}
+.bhead i{width:11px;height:11px;border-radius:50%;background:#c9cdda}
+.bhead span{margin-left:10px;font-size:13px;background:#fff;border-radius:6px;padding:3px 10px;color:#5a5f70;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.issues{list-style:none;margin:0;padding:18px;display:grid;gap:12px}
+.issues li{display:grid;grid-template-columns:32px minmax(0,1fr);gap:12px;align-items:start;padding:14px;border-radius:12px;background:#f6f7fb}
+.issues .n{width:32px;height:32px;border-radius:50%;background:#ff5b3a;color:#fff;display:grid;place-items:center;font:700 15px Onest,sans-serif}
+.issues b{display:block;font-size:16px}.issues small{font-size:14px;color:#5a5f70;display:block;margin-top:2px}
+.issues em{font-style:normal;color:#11865a;font-weight:600}
+@media(max-width:860px){.audit{grid-template-columns:1fr}}
+/* pains */
+.head2{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:32px}
+.head2 p{margin:0}
+.pains{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.pain{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;display:grid;grid-template-columns:52px minmax(0,1fr);gap:18px}
+.pain svg{width:52px;height:52px}
+.pain q{display:block;font:700 20px/1.25 Onest,sans-serif;margin-bottom:10px;quotes:"“" "”"}
+.pain p{margin:0;color:var(--mute);font-size:16px}
+.pain p b{color:var(--ink)}
+@media(max-width:760px){.pains{grid-template-columns:1fr}}
+/* work */
+.works{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.work{display:grid;gap:14px}
+.shot{border-radius:16px;overflow:hidden;aspect-ratio:4/3;position:relative;border:1px solid var(--line)}
+.shot svg{position:absolute;inset:0;width:100%;height:100%}
+.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .4s}
+a.shot:hover img{transform:scale(1.03)}
+.work h3 a{text-decoration:none}.work h3 a:hover{color:var(--blue)}
+.wd{font-size:15px;color:var(--mute);margin:0}
+.tags span.wip{background:var(--coral);color:#fff;font-weight:600}
+.tags{display:flex;flex-wrap:wrap;gap:6px}.tags span{font-size:13px;padding:3px 10px;border-radius:999px;background:var(--soft)}
+.res{display:flex;gap:18px;font-size:15px;color:var(--mute)}.res b{display:block;font:800 26px Onest,sans-serif;color:var(--ink);white-space:nowrap}
+.sample{font-size:14px;color:var(--mute);margin-top:18px}
+@media(max-width:960px){.works{grid-template-columns:1fr 1fr}}@media(max-width:620px){.works{grid-template-columns:1fr}}
+/* prices */
+.soft{background:var(--soft)}
+.plans{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;align-items:stretch}
+@media(max-width:1180px){.plans{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* AI assistant */
+.ink{background:#14161f;color:#eef0f8}
+.ink .lead{color:#b4b9cc}
+.ink .btn.sec{color:#fff}
+.ai-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center;margin-bottom:clamp(36px,5vw,56px)}
+.ai-top h2{font-size:clamp(30px,3.6vw,46px)}
+.ai-top .lead{margin-bottom:24px}
+.chat{background:#efe9e1;color:#14161f;border-radius:24px;overflow:hidden;position:relative;box-shadow:0 18px 0 -6px #2440f0}
+.chat-head{display:flex;gap:12px;align-items:center;background:#0f6e5c;color:#fff;padding:12px 16px}
+.chat-head i{width:38px;height:38px;border-radius:50%;background:#fff;color:#0f6e5c;display:grid;place-items:center;font:700 14px Onest,sans-serif;font-style:normal}
+.chat-head b{display:block;font-size:15px}.chat-head span{font-size:13px;opacity:.85}
+.msgs{padding:16px;display:grid;gap:8px}
+.msgs p{margin:0;max-width:82%;padding:8px 12px 18px;border-radius:12px;font-size:15px;line-height:1.4;position:relative}
+.msgs time{position:absolute;right:10px;bottom:3px;font-size:11px;color:#6b7280}
+.msgs .c{justify-self:end;background:#d9fdd3;border-top-right-radius:3px}
+.msgs .a{justify-self:start;background:#fff;border-top-left-radius:3px}
+.lead-toast{margin:4px 16px 16px;background:#14161f;color:#fff;border-radius:14px;padding:12px 14px;border-left:5px solid #ff5b3a}
+.lead-toast b{display:block;font-size:14px}.lead-toast span{font-size:13px;color:#c9cdda}
+.chat .ex{position:absolute;top:16px;right:16px;font-size:12px;color:#fff;opacity:.8}
+.ai-sub{font-size:22px;margin-bottom:18px}
+.ai-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.ai-card{background:#1d2030;border:1px solid #2c3046;border-radius:18px;padding:20px}
+.ai-card q{display:block;font:700 18px/1.3 Onest,sans-serif;margin-bottom:8px;quotes:"“" "”";color:#fff}
+.ai-card p{margin:0;font-size:15px;color:#b4b9cc}
+.ai-card p b{color:#fff}
+@media(max-width:960px){.ai-top{grid-template-columns:1fr}.ai-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.ai-grid{grid-template-columns:1fr}.chat .ex{display:none}}
+.plan{background:var(--card);border-radius:24px;padding:28px;display:flex;flex-direction:column;border:1px solid var(--line)}
+.plan.hit{background:var(--blue);color:#fff;border-color:var(--blue)}
+.plan .tag{align-self:flex-start;font-size:13px;font-weight:600;background:var(--coral);color:#fff;border-radius:999px;padding:3px 10px;margin-bottom:12px}
+.price{font:800 44px/1 Onest,sans-serif;letter-spacing:-.02em;margin:14px 0 4px;white-space:nowrap}
+.price small{font:500 16px "Golos Text",sans-serif;opacity:.75}
+.plan>p{font-size:15px;opacity:.8}
+.plan ul{list-style:none;padding:0;margin:14px 0 24px;display:grid;gap:9px;font-size:16px;flex:1}
+.plan li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:8px}
+.plan li::before{content:"";width:18px;height:18px;margin-top:4px;border-radius:50%;background:var(--ok) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3 3 7-7' stroke='white' stroke-width='2.4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") center/14px no-repeat}
+.plan.hit li::before{background-color:#fff;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3 3 7-7' stroke='%232440f0' stroke-width='2.4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E")}
+.plan .btn{width:100%}
+.plan.hit .btn.sec{border-color:#fff}
+.incl{margin-top:22px;font-size:15px;color:var(--mute)}
+@media(max-width:700px){.plans{grid-template-columns:1fr;max-width:560px}}
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;counter-reset:s;position:relative}
+.step{padding:0 20px 0 0;position:relative}
+.step .dot{width:48px;height:48px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font:800 18px Onest,sans-serif;position:relative;z-index:1}
+.step:not(:last-child)::after{content:"";position:absolute;top:24px;left:48px;right:0;height:2px;background:var(--line)}
+.step .when{display:inline-block;margin:18px 0 8px;font-size:14px;font-weight:600;color:var(--blue);white-space:nowrap}
+.step p{font-size:16px;color:var(--mute)}
+@media(max-width:860px){.steps{grid-template-columns:1fr;gap:22px}.step{display:grid;grid-template-columns:48px minmax(0,1fr);gap:0 18px;padding:0}.step .dot{grid-row:span 3}.step .when{margin:4px 0 4px}.step:not(:last-child)::after{top:52px;left:23px;width:2px;height:calc(100% - 30px);right:auto}}
+/* trust */
+.trust{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 32px}
+.trust div{border-top:2px solid var(--ink);padding-top:16px}
+.trust p{color:var(--mute);font-size:16px;margin:0}
+@media(max-width:860px){.trust{grid-template-columns:1fr 1fr}}@media(max-width:560px){.trust{grid-template-columns:1fr}}
+/* reviews */
+.revs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.rev{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:14px}
+.stars{color:var(--coral);letter-spacing:2px;font-size:18px}
+.rev blockquote{margin:0;font-size:17px;flex:1}
+.who{display:flex;gap:12px;align-items:center;font-size:15px}.who i{width:42px;height:42px;border-radius:50%;background:var(--soft);display:grid;place-items:center;font:700 15px Onest,sans-serif;font-style:normal;color:var(--blue)}
+.who span{display:block;color:var(--mute);font-size:14px}
+@media(max-width:960px){.revs{grid-template-columns:1fr}}
+/* faq */
+.faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,64px)}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:20px 40px 20px 0;font:700 19px/1.3 Onest,sans-serif;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:16px;font-size:28px;font-weight:500;color:var(--blue)}
+details[open] summary::after{content:"−"}
+details p{color:var(--mute);padding-bottom:18px;margin:0}
+summary:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+@media(max-width:860px){.faq{grid-template-columns:1fr}}
+/* cta */
+.cta{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start}
+form{background:#fff;color:#14161f;border-radius:24px;padding:28px;display:grid;gap:14px}
+label{font-size:15px;font-weight:600;display:grid;gap:6px}
+input,textarea,select{font:16px "Golos Text",sans-serif;padding:13px 14px;border:1.5px solid #d3d6e2;border-radius:12px;background:#fff;color:#14161f;width:100%}
+input:focus,textarea:focus{outline:3px solid color-mix(in srgb,#2440f0 35%,transparent);border-color:#2440f0}
+textarea{min-height:96px;resize:vertical}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fine{font-size:13px;color:#5a5f70;margin:0}.fine a{color:#2440f0}
+.msg{font-size:15px;color:#11865a;font-weight:600;min-height:1.2em;margin:0}
+.alt{display:grid;gap:10px;margin-top:26px}
+.alt div{display:flex;gap:12px;align-items:baseline;font-size:17px}.alt span{min-width:96px;color:color-mix(in srgb,#fff 70%,transparent);font-size:15px}
+@media(max-width:860px){.cta{grid-template-columns:1fr}}@media(max-width:480px){.row2{grid-template-columns:1fr}}
+footer{padding:32px max(5vw,16px);border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.about{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,64px);align-items:start}
+.who-card{background:var(--blue);color:#fff;border-radius:24px;padding:28px}
+img.ava{object-fit:cover;background:#5d666c}
+.photo{display:block;width:100%;height:auto;aspect-ratio:600/560;object-fit:cover;object-position:50% 12%;border-radius:16px;margin-bottom:18px;background:#5d666c}
+.who-card .where{color:color-mix(in srgb,#fff 78%,transparent);font-size:15px;margin-bottom:20px}
+.nums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;border-top:1px solid color-mix(in srgb,#fff 30%,transparent);padding-top:18px}
+.nums b{display:block;font:800 26px/1.1 Onest,sans-serif;letter-spacing:-.02em;white-space:nowrap}
+.nums span{font-size:14px;color:color-mix(in srgb,#fff 78%,transparent)}
+.story p{font-size:17px}
+@media(min-width:861px){.who-card{position:sticky;top:96px}}
+@media(max-width:860px){.about{grid-template-columns:1fr}}
+.mob{display:none}
+@media(max-width:600px){h1{font-size:32px}.hero{gap:18px}.hero>div:first-child{display:contents}.hero>div>*{order:2}.hero h1{order:0;margin:0}.stage{order:1;aspect-ratio:1.15}.bar .btn{display:none}.logo{white-space:nowrap}}
+@media(max-width:700px){.mob{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;box-shadow:0 8px 24px rgba(0,0,0,.25)}body{padding-bottom:76px}}
+</style>
+</head>
+<body>
+
+
+<header class="top">
+  <div class="bar">
+    <a class="logo" href="#top"><i>DN</i>Dmytryi Nikitin</a>
+    <nav aria-label="Sections"><a href="#pains">How I help</a><a href="#ai">AI assistant</a><a href="#work">Work</a><a href="#about">About</a><a href="#prices">Pricing</a><a href="#process">Process</a><a href="#faq">FAQ</a></nav>
+    <a class="btn pri" href="#contact">Get a quote</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="band"><div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Websites and Google Ads that get Irish small businesses more calls</h1>
+      <p class="lead">I build your website in 3 weeks for a fixed price, then set up Google Ads so local customers find you first. You deal with me directly, with no account managers and no middlemen.</p>
+      <div class="acts">
+        <a class="btn pri" href="#contact">Send an enquiry</a>
+        <a class="btn sec" href="#work">See my work</a>
+      </div>
+      <p class="under">Takes a minute · I reply within one working day</p>
+      <div class="me">
+        <img class="ava" src="img/me-face.jpg" alt="Dmytryi Nikitin" width="56" height="56">
+        <p><b>Dmytryi Nikitin</b>, web developer based in Bray, working with businesses all over Ireland, from Dublin to Cork and Galway. 5+ years in B2B sales before building websites, so every page I make is built to bring you enquiries.</p>
+      </div>
+    </div>
+    <div class="stage" role="img" aria-label="Laptop and phone showing a plumber's website receiving new enquiries">
+      <svg viewBox="0 0 600 555" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a55ff"/><stop offset="1" stop-color="#1f35d8"/></linearGradient>
+          <linearGradient id="scr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eef1ff"/></linearGradient>
+          <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#ffffff" opacity=".14"/></pattern>
+          <symbol id="card" viewBox="0 0 230 64"><rect width="230" height="64" rx="16" fill="#fff"/><circle cx="32" cy="32" r="17" fill="#11865a"/><path d="M24 32.5l5.5 5.5 11-11" stroke="#fff" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+        </defs>
+        <rect width="600" height="555" fill="url(#sky)"/>
+        <rect width="600" height="555" fill="url(#dots)"/>
+        <circle cx="520" cy="80" r="120" fill="#ffffff" opacity=".06"/>
+        <ellipse cx="290" cy="468" rx="250" ry="16" fill="#0f1fa0" opacity=".45"/>
+        <rect x="70" y="120" width="440" height="290" rx="18" fill="#14161f"/>
+        <rect x="84" y="134" width="412" height="262" rx="6" fill="url(#scr)"/>
+        <rect x="84" y="134" width="412" height="34" fill="#ffffff"/>
+        <circle cx="104" cy="151" r="8" fill="#2440f0"/><rect x="118" y="146" width="96" height="10" rx="5" fill="#14161f"/>
+        <rect x="300" y="146" width="40" height="8" rx="4" fill="#c9cdda"/><rect x="350" y="146" width="40" height="8" rx="4" fill="#c9cdda"/>
+        <rect x="408" y="141" width="74" height="20" rx="10" fill="#ff5b3a"/>
+        <rect x="104" y="192" width="200" height="18" rx="6" fill="#14161f"/>
+        <rect x="104" y="218" width="160" height="18" rx="6" fill="#14161f"/>
+        <rect x="104" y="248" width="180" height="8" rx="4" fill="#a3a9bf"/><rect x="104" y="262" width="150" height="8" rx="4" fill="#a3a9bf"/>
+        <rect x="104" y="284" width="112" height="30" rx="15" fill="#ff5b3a"/><rect x="224" y="284" width="90" height="30" rx="15" fill="none" stroke="#14161f" stroke-width="2"/>
+        <rect x="330" y="186" width="148" height="140" rx="12" fill="#dfe4ff"/>
+        <path d="M352 300 L352 238 L404 214 L456 238 L456 300 Z" fill="#2440f0"/><path d="M344 242 L404 206 L464 242" stroke="#14161f" stroke-width="7" fill="none" stroke-linejoin="round"/>
+        <rect x="390" y="262" width="28" height="38" fill="#ffffff"/><rect x="366" y="248" width="16" height="16" fill="#ffffff" opacity=".8"/><rect x="426" y="248" width="16" height="16" fill="#ffffff" opacity=".8"/>
+        <g fill="#ffffff"><rect x="104" y="340" width="116" height="40" rx="8"/><rect x="232" y="340" width="116" height="40" rx="8"/><rect x="360" y="340" width="118" height="40" rx="8"/></g>
+        <g fill="#c9cdda"><rect x="116" y="352" width="60" height="7" rx="3"/><rect x="244" y="352" width="60" height="7" rx="3"/><rect x="372" y="352" width="60" height="7" rx="3"/><rect x="116" y="364" width="84" height="6" rx="3"/><rect x="244" y="364" width="84" height="6" rx="3"/><rect x="372" y="364" width="84" height="6" rx="3"/></g>
+        <path d="M40 410 H540 L520 448 Q516 456 506 456 H74 Q64 456 60 448 Z" fill="#2a2d3a"/><path d="M40 410 H540 L536 418 H44 Z" fill="#4a4e60"/><rect x="250" y="410" width="80" height="8" rx="4" fill="#14161f"/>
+        <g transform="translate(452 230) rotate(6)">
+          <rect x="0" y="0" width="116" height="226" rx="20" fill="#14161f"/>
+          <rect x="7" y="8" width="102" height="210" rx="14" fill="#ffffff"/>
+          <rect x="40" y="13" width="36" height="6" rx="3" fill="#14161f"/>
+          <rect x="17" y="34" width="62" height="9" rx="4" fill="#14161f"/><rect x="17" y="49" width="48" height="9" rx="4" fill="#14161f"/>
+          <rect x="17" y="68" width="82" height="62" rx="8" fill="#dfe4ff"/><path d="M34 120 V96 L58 84 L82 96 V120 Z" fill="#2440f0"/>
+          <rect x="17" y="140" width="76" height="6" rx="3" fill="#c9cdda"/><rect x="17" y="151" width="60" height="6" rx="3" fill="#c9cdda"/>
+          <rect x="17" y="172" width="82" height="30" rx="15" fill="#ff5b3a"/><path d="M47 182 q3 9 10 11 l3-3 4 2 -1 4 q-12 1-18-12 l4-1 2 4z" fill="#fff"/>
+        </g>
+        <g class="ping"><use href="#card" x="24" y="40" width="230" height="64"/><text x="84" y="66" font-family="Golos Text,sans-serif" font-size="15" font-weight="600" fill="#14161f">New enquiry</text><text x="84" y="86" font-family="Golos Text,sans-serif" font-size="13" fill="#5a5f70">Burst pipe, Rathmines</text></g>
+        <g class="ping b"><use href="#card" x="300" y="34" width="230" height="64"/><text x="360" y="60" font-family="Golos Text,sans-serif" font-size="15" font-weight="600" fill="#14161f">Call from website</text><text x="360" y="80" font-family="Golos Text,sans-serif" font-size="13" fill="#5a5f70">Boiler service, 2 min ago</text></g>
+        <g class="ping c"><use href="#card" x="40" y="478" width="230" height="64"/><text x="100" y="504" font-family="Golos Text,sans-serif" font-size="15" font-weight="600" fill="#14161f">New enquiry</text><text x="100" y="524" font-family="Golos Text,sans-serif" font-size="13" fill="#5a5f70">From Google Ads, Swords</text></g>
+      </svg>
+    </div>
+  </div>
+  <div class="facts">
+    <div><b>from €650</b><span>full website, price agreed up front</span></div>
+    <div><b>3 weeks</b><span>from first chat to going live</span></div>
+    <div><b>1 person</b><span>I plan, design and build it myself</span></div>
+    <div><b>€0</b><span>hidden fees, no long contracts</span></div>
+  </div>
+</div></section>
+
+<section class="band blue" id="audit"><div class="wrap audit">
+  <div>
+    <h2>Send me your website and I'll check it for free</h2>
+    <p class="lead">I'll open it on my phone and go through it the way your customers do. You get back the 3 things that are costing you enquiries, and how to fix each one.</p>
+    <p>No call needed and no obligation. Even if we never work together, the list is yours to keep. Here's an example of what you'll get:</p>
+    <div class="acts" style="margin-top:22px"><a class="btn pri" href="#contact">Get my free website check</a></div>
+  </div>
+  <div class="browser" aria-label="Sample website review">
+    <div class="bhead"><i></i><i></i><i></i><span>Example check · a plumber's website</span></div>
+    <ul class="issues">
+      <li><span class="n">1</span><div><b>Your phone number isn't on the first screen</b><small>On mobile it only shows up in the footer. <em>Fix:</em> a "Call now" button at the top of every page.</small></div></li>
+      <li><span class="n">2</span><div><b>The site takes 6.8 seconds to load</b><small>Half of visitors leave before that. <em>Fix:</em> compressed images and faster hosting, aiming for under 2 seconds.</small></div></li>
+      <li><span class="n">3</span><div><b>You don't show up for "plumber Dublin 6"</b><small>Competitors are getting those calls. <em>Fix:</em> local area pages and a proper Google Business Profile.</small></div></li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="band" id="pains"><div class="wrap">
+  <div class="head2"><h2>Sound familiar?</h2><p class="lead">These are the problems small business owners bring to me most often.</p></div>
+  <div class="pains" id="painList"></div>
+</div></section>
+
+<section class="band ink" id="ai"><div class="wrap">
+  <div class="ai-top">
+    <div>
+      <h2>An AI assistant that answers your customers while you work</h2>
+      <p class="lead">It replies on your website, WhatsApp, Messenger and Instagram in seconds, day and night. It handles the simple questions, takes the customer's details and sends the enquiry to you. I've set these up for about ten businesses.</p>
+      <div class="acts"><a class="btn pri" href="#contact">Ask about an AI assistant</a><a class="btn sec" href="#prices">See the price</a></div>
+    </div>
+    <div class="chat" aria-label="Example conversation with an AI assistant on a dental clinic's website">
+      <div class="chat-head"><i>SC</i><div><b>Smile Clinic assistant</b><span>Replies instantly · AI assistant</span></div></div>
+      <div class="msgs">
+        <p class="c">Hi, are you open on Saturdays? I've a chipped tooth<time>22:14</time></p>
+        <p class="a">Hi! Yes, we're open Saturdays 9am–1pm. A chipped tooth is usually seen as an urgent appointment. Would you like me to ask the team for the first free slot?<time>22:14</time></p>
+        <p class="c">Yes please<time>22:15</time></p>
+        <p class="a">Of course. What's your name and the best number to reach you?<time>22:15</time></p>
+        <p class="c">Niamh, 087 555 0199<time>22:15</time></p>
+        <p class="a">Thanks Niamh! I've passed this to the team and they'll text you by 9am tomorrow to confirm.<time>22:15</time></p>
+      </div>
+      <div class="lead-toast"><b>New enquiry sent to your WhatsApp</b><span>Niamh · chipped tooth · wants Saturday · 087 555 0199</span></div>
+      <small class="ex">Example conversation</small>
+    </div>
+  </div>
+  <h3 class="ai-sub">What business owners worry about, and how the assistant handles it</h3>
+  <div class="ai-grid" id="aiList"></div>
+</div></section>
+
+<section class="band soft" id="work"><div class="wrap">
+  <div class="head2"><h2>Recent work</h2><p class="lead">The business, what I did, and what changed after launch.</p></div>
+  <div class="works" id="workList"></div>
+</div></section>
+
+<section class="band" id="about"><div class="wrap about">
+  <aside class="who-card">
+    <img class="photo" src="img/me.jpg" alt="Dmytryi Nikitin, web developer in Bray" width="600" height="703">
+    <h3>Dmytryi Nikitin</h3>
+    <p class="where">Web developer · Based in Bray, Co. Wicklow<br>Working with clients across Ireland, in person or remotely</p>
+    <div class="nums">
+      <div><b>5+ years</b><span>in B2B sales before web</span></div>
+      <div><b>up to 30%</b><span>above target with my sales teams</span></div>
+      <div><b>~10</b><span>businesses using my AI assistants</span></div>
+      <div><b>4 a month</b><span>new clients for AtticUp, as planned</span></div>
+    </div>
+  </aside>
+  <div class="story">
+    <h2>Hi, I'm Dmytryi</h2>
+    <p class="lead">Plenty of people can make a website look good. I build websites that bring in customers.</p>
+    <p>Before I started building websites, I spent over five years in B2B sales, leading teams that beat their targets by up to 30%. So every page I build is designed around one question: <b>will this turn a visitor into an enquiry?</b></p>
+    <p>I've built websites for a photographer, an estate agent and an attic conversion company, which now gets the 4 new clients a month it was aiming for. I've also set up AI assistants that answer website visitors and capture leads around the clock for about ten businesses.</p>
+    <p>You deal with me directly, from the first call to launch: no agency middlemen, no jargon, and a fixed price agreed in writing. You get a clear plan within days and a working website in weeks, not months.</p>
+    <p>I'm based in Bray, but I work with businesses all over Ireland: Dublin, Wicklow, Cork, Galway, Limerick and everywhere in between. Most of the work happens by phone, video call and WhatsApp, so where you are makes no difference. And if you're around Dublin or Wicklow, I'm happy to meet in person.</p>
+    <div class="acts" style="margin-top:22px"><a class="btn pri" href="#contact">Let's talk about your website</a></div>
+  </div>
+</div></section>
+
+<section class="band" id="prices"><div class="wrap">
+  <div class="head2"><h2>Clear pricing, no surprises</h2><p class="lead">Fixed prices. You get the exact figure in writing before any work starts.</p></div>
+  <div class="plans" id="planList"></div>
+  <p class="incl">Every website includes: domain and hosting for the first year, SSL, mobile-friendly design, basic SEO, an enquiry form and a 30-minute training session. The price you see is the price you pay, with nothing added on top.</p>
+</div></section>
+
+<section class="band soft" id="process"><div class="wrap">
+  <div class="head2"><h2>How it works</h2><p class="lead">Four steps, and you always know what happens next.</p></div>
+  <div class="steps" id="stepList"></div>
+</div></section>
+
+<section class="band" id="why"><div class="wrap">
+  <h2 style="margin-bottom:32px">Why working with me is low-risk</h2>
+  <div class="trust" id="trustList"></div>
+</div></section>
+
+<section class="band soft" id="reviews" hidden><div class="wrap">
+  <div class="head2"><h2>What clients say</h2><p class="lead">From the business owners I have worked with.</p></div>
+  <div class="revs" id="revList"></div>
+</div></section>
+
+<section class="band" id="faq"><div class="wrap faq">
+  <div><h2>Questions people ask</h2><p class="lead">Can't find your answer? Send me a message and I'll reply within one working day.</p></div>
+  <div id="faqList"></div>
+</div></section>
+
+<section class="band blue" id="contact"><div class="wrap cta">
+  <div>
+    <h2>Let's see how many enquiries your website is missing</h2>
+    <p class="lead">Fill in the form and tell me a bit about your business. I'll come back to you within one working day with some first ideas and a rough price. No hard sell.</p>
+    <div class="alt">
+      <div><span>Phone</span><b><a href="tel:+353851215803">+353 85 121 5803</a></b></div>
+      <div><span>Email</span><b><a href="mailto:Dmytryinikitingreen@gmail.com" style="overflow-wrap:anywhere">Dmytryinikitingreen@gmail.com</a></b></div>
+      <div><span>WhatsApp</span><b><a href="https://wa.me/353851215803" target="_blank" rel="noopener">+353 85 121 5803</a></b></div>
+    </div>
+  </div>
+  <form id="leadForm" novalidate>
+    <div class="row2">
+      <label for="f-name">Name<input id="f-name" name="name" autocomplete="name" required></label>
+      <label for="f-phone">Phone<input id="f-phone" name="phone" type="tel" autocomplete="tel"></label>
+    </div>
+    <label for="f-biz">Type of business<select id="f-biz" name="biz"><option>Trades (plumber, electrician, builder)</option><option>Health and beauty (salon, clinic)</option><option>Café, restaurant or takeaway</option><option>Shop or online store</option><option>Something else</option></select></label>
+    <label for="f-email">Email<input id="f-email" name="email" type="email" autocomplete="email"></label>
+    <label for="f-site">Your website (if you have one)<input id="f-site" name="site" placeholder="yourbusiness.ie"></label>
+    <label for="f-need">What do you need?<select id="f-need" name="need"><option>A new website</option><option>Redo my current website</option><option>Google Ads</option><option>An AI assistant for my website or messengers</option><option>Not sure yet, I'd like advice</option></select></label>
+    <label for="f-msg">A few words about your business<textarea id="f-msg" name="msg" placeholder="For example: plumber in Dublin, want more calls from Google"></textarea></label>
+    <input type="checkbox" name="botcheck" id="f-bot" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
+    <button class="btn pri" type="submit" id="f-send">Send enquiry</button>
+    <p class="msg" id="formMsg" role="status"></p>
+    <p class="fine">I'll only use your details to reply to you. See the <a href="privacy.html">privacy policy</a>.</p>
+  </form>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Dmytryi Nikitin · Websites, Google Ads and AI assistants · Based in Bray, Co. Wicklow</span><span>Working with small businesses all over Ireland · <a href="privacy.html">Privacy policy</a></span></div></footer>
+<a class="btn pri mob" href="#contact">Send an enquiry</a>
+
+<script>{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ico={
+ call:'<circle cx="26" cy="26" r="26" fill="var(--soft)"/><path d="M18 16q2 13 15 19l4-4 6 3-2 6q-20 0-27-21z" fill="var(--blue)"/>',
+ search:'<circle cx="26" cy="26" r="26" fill="var(--soft)"/><circle cx="23" cy="23" r="9" stroke="var(--blue)" stroke-width="4" fill="none"/><path d="M30 30l8 8" stroke="var(--coral)" stroke-width="5" stroke-linecap="round"/>',
+ money:'<circle cx="26" cy="26" r="26" fill="var(--soft)"/><rect x="13" y="18" width="26" height="16" rx="3" fill="var(--blue)"/><circle cx="26" cy="26" r="4" fill="#fff"/><path d="M34 38l6 6M40 38l-6 6" stroke="var(--coral)" stroke-width="3.5" stroke-linecap="round"/>',
+ time:'<circle cx="26" cy="26" r="26" fill="var(--soft)"/><circle cx="26" cy="26" r="12" fill="var(--blue)"/><path d="M26 19v8l5 3" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>',
+ chart:'<circle cx="26" cy="26" r="26" fill="var(--soft)"/><rect x="15" y="28" width="6" height="10" rx="2" fill="var(--blue)"/><rect x="24" y="22" width="6" height="16" rx="2" fill="var(--blue)"/><rect x="33" y="15" width="6" height="23" rx="2" fill="var(--coral)"/>',
+ ghost:'<circle cx="26" cy="26" r="26" fill="var(--soft)"/><path d="M16 38V24a10 10 0 0120 0v14l-4-3-3 3-3-3-3 3-3-3z" fill="var(--blue)"/><circle cx="22" cy="25" r="2" fill="#fff"/><circle cx="30" cy="25" r="2" fill="#fff"/>'};
+const pains=[
+ ["call","I have a website, but the phone isn't ringing","I rebuild it around one goal: <b>getting people to call or send an enquiry</b>. A call button on every screen, with clear prices and reviews right beside it."],
+ ["search","Customers can't find me on Google","Pages for each service and area you cover, a proper <b>Google Business Profile</b> and fast loading, so you show up for searches like \"electrician Cork\"."],
+ ["money","I'm paying for ads and getting very little back","I start with an <b>audit of your Google Ads account</b>: cut wasted searches and set up call tracking, so you can see what each enquiry actually costs."],
+ ["time","I don't have time to deal with the website","I look after it for you: updates, changes and backups. <b>Just send me a WhatsApp</b> and I'll make the change within one working day."],
+ ["chart","I've no idea what's actually working","Once a month you get a <b>one-page report</b>: how many calls and enquiries came in, and where they came from."],
+ ["ghost","My last web designer disappeared","Your website, domain and logins are <b>in your name</b> from day one. I reply within one working day and I'm still here after launch."]];
+const aiPains=[
+ ["Messages come in at night, and by morning the customer has gone elsewhere","It replies in seconds, <b>24/7</b>, on your website, WhatsApp, Messenger and Instagram. No enquiry waits until Monday."],
+ ["I answer the same questions all day","Opening hours, prices, areas, availability: it handles the everyday questions, so <b>your phone only rings for real jobs</b>."],
+ ["What if it says something wrong?","It only answers from information <b>you've approved</b>. If it doesn't know, it says so, takes the customer's details and asks you. It never guesses."],
+ ["Visitors look at the site and leave without getting in touch","It greets them, asks a few short questions (what they need, where, when) and turns a visit into an <b>enquiry with a name and number</b>."],
+ ["Urgent jobs need a real person","You choose which topics come straight to you. It passes them to <b>your phone or WhatsApp</b> with a short summary of the chat."],
+ ["I don't have time to set up a bot","I set it up for you in <b>about a week</b>. You fill in a short checklist (prices, hours, areas, holidays) and approve the answers before it goes live."],
+ ["Will it sound like a robot?","It writes in your tone, keeps replies short and friendly, and is <b>always open that it's an AI assistant</b>, like a good receptionist who knows when to call you."],
+ ["What about customer data and GDPR?","It collects only what's needed to reply. I add the right privacy notice and <b>tell you exactly where the data is stored</b>, using tools that don't train their AI on your chats."],
+ ["Is it worth the money?","Every month you get a short report: questions answered and leads captured. <b>No contract</b>, cancel with 30 days' notice."]];
+document.getElementById('aiList').innerHTML=aiPains.map(([q,a])=>`<article class="ai-card"><q>${esc(q)}</q><p>${a}</p></article>`).join('');
+document.getElementById('painList').innerHTML=pains.map(([i,q,a])=>`<article class="pain"><svg viewBox="0 0 52 52" aria-hidden="true">${ico[i]}</svg><div><q>${esc(q)}</q><p>${a}</p></div></article>`).join('');
+
+const works=[
+ {n:"AtticUp — attic conversions, Dublin",img:"img/atticup.jpg",url:"https://atticup.ie",d:"Full set-up for an attic conversion company: a new website with WhatsApp and free-survey enquiries, a complete Google Business Profile so they appear on Google Maps, and Google Ads campaigns. The goal was 4 new clients a month, and they now get 4 new clients every month.",t:["Website","Google Business Profile","Google Maps","Google Ads"],r:[["4","new clients every month"],["Goal","met in full"]]},
+ {n:"Yuliia Kompanets — photographer, Kyiv",img:"img/kompanec.jpg",url:"https://kompanec-photo.kiev.ua/",d:"Personal website for a family and event photographer: a warm \"real emotions, not posed shots\" message, clear prices for every type of shoot, and one-tap booking via Telegram.",t:["Website","Pricing","Telegram bookings"],r:[["5+","packages with prices shown"],["1 tap","to book on Telegram"]]},
+ {n:"Training for estate agents",wip:1,d:"I'm currently building the website for a project that trains estate agents: course information, enrolment and enquiries in one place. More details once it launches.",t:["In progress","Website","Online enrolment"],c:["#0f7d74","#d9f3ef","#14161f"],r:[]}];
+const shot=(c,i)=>`<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="300" fill="${c[1]}"/><rect x="0" y="0" width="400" height="38" fill="#fff"/><circle cx="24" cy="19" r="8" fill="${c[0]}"/><rect x="40" y="14" width="80" height="10" rx="5" fill="#14161f"/><rect x="316" y="10" width="68" height="18" rx="9" fill="${c[2]}"/><rect x="24" y="66" width="${170-i*10}" height="16" rx="5" fill="#14161f"/><rect x="24" y="90" width="${130+i*12}" height="16" rx="5" fill="#14161f"/><rect x="24" y="118" width="150" height="7" rx="3" fill="#7d8296"/><rect x="24" y="131" width="120" height="7" rx="3" fill="#7d8296"/><rect x="24" y="152" width="96" height="28" rx="14" fill="${c[2]}"/><rect x="220" y="58" width="156" height="128" rx="12" fill="${c[0]}"/><circle cx="${270+i*20}" cy="110" r="${26+i*4}" fill="#fff" opacity=".9"/><rect x="236" y="160" width="${70+i*14}" height="8" rx="4" fill="#fff" opacity=".7"/>${[0,1,2].map(k=>`<rect x="${24+k*122}" y="208" width="108" height="66" rx="10" fill="#fff"/><rect x="${36+k*122}" y="222" width="54" height="7" rx="3" fill="${c[0]}"/><rect x="${36+k*122}" y="236" width="80" height="6" rx="3" fill="#c9cdda"/><rect x="${36+k*122}" y="248" width="64" height="6" rx="3" fill="#c9cdda"/>`).join('')}</svg>`;
+document.getElementById('workList').innerHTML=works.map((w,i)=>`<article class="work">${w.img?`<a class="shot" href="${esc(w.url)}" target="_blank" rel="noopener"><img src="${esc(w.img)}" alt="${esc(w.n)}" loading="lazy"></a>`:`<div class="shot">${shot(w.c,i)}</div>`}<h3>${w.url?`<a href="${esc(w.url)}" target="_blank" rel="noopener">${esc(w.n)}</a>`:esc(w.n)}</h3>${w.d?`<p class="wd">${esc(w.d)}</p>`:''}<div class="tags">${w.t.map(t=>`<span${t==='In progress'?' class="wip"':''}>${esc(t)}</span>`).join('')}</div><div class="res">${w.r.map(([b,s])=>`<div><b>${esc(b)}</b>${esc(s)}</div>`).join('')}</div></article>`).join('');
+
+const plans=[
+ {n:"Starter website",p:"€650",u:"",d:"So people can find you and call you straight away.",f:["Up to 5 pages","Call and WhatsApp buttons","Google Business Profile set-up","Live in 2 weeks"],b:"Ask about Starter"},
+ {n:"Lead-generating website",p:"€1,490",u:"",d:"For businesses that want a steady flow of new customers.",f:["Up to 12 pages for services and areas","Reviews, prices and online booking","SEO for your key searches","Call and enquiry tracking","Live in 3 weeks"],b:"Choose this package",hit:1},
+ {n:"AI assistant",p:"€350",u:" set-up",d:"Then from €49 a month. Answers your customers 24/7 and sends you the leads.",f:["Website chat, WhatsApp, Messenger and Instagram","Trained on your prices, hours and FAQs","You approve every answer before launch","Leads sent to your phone or email","Monthly report, no contract"],b:"Ask about an AI assistant"},
+ {n:"Google Ads",p:"€350",u:" / month",d:"Ads that pay for themselves. Your click budget is paid separately to Google.",f:["Account audit and campaign set-up","Only searches that bring customers","Monthly report","No contract, 30 days' notice"],b:"Ask about Google Ads"}];
+document.getElementById('planList').innerHTML=plans.map(p=>`<article class="plan${p.hit?' hit':''}">${p.hit?'<span class="tag">Most popular</span>':''}<h3>${esc(p.n)}</h3><div class="price">from ${esc(p.p)}<small>${esc(p.u)}</small></div><p>${esc(p.d)}</p><ul>${p.f.map(f=>`<li>${esc(f)}</li>`).join('')}</ul><a class="btn ${p.hit?'pri':'sec'}" href="#contact">${esc(p.b)}</a></article>`).join('');
+
+const steps=[
+ ["A quick chat","Day 1","We talk about your business, your customers and what you want. I look over your current website and ads, if you have them."],
+ ["Plan and price","Days 2–3","You get the site structure, timeline and a fixed price in writing. 50% deposit to start."],
+ ["Design and build","Weeks 1–3","I show you the design and we make changes together. I can help with the text and photos too."],
+ ["Launch and support","After launch","I set up analytics and show you how to make edits. The first month of support is free."]];
+document.getElementById('stepList').innerHTML=steps.map((s,i)=>`<div class="step"><div class="dot">${i+1}</div><span class="when">${esc(s[1])}</span><div><h3>${esc(s[0])}</h3><p>${esc(s[2])}</p></div></div>`).join('');
+
+const trust=[
+ ["Fixed price in writing","The agreed figure doesn't change, even if the job takes me longer than planned."],
+ ["Pay in two parts","50% to start and 50% at launch, once you're happy with the site."],
+ ["Everything is in your name","Domain, hosting and logins belong to you. You're free to move to another developer at any time."],
+ ["Reply within one working day","Message me on WhatsApp or email and you hear back from the person actually building your site."],
+ ["Google Ads with no contract","Stay as long as you see results. Cancel with 30 days' notice."],
+ ["Anywhere in Ireland","Based in Bray, working with clients nationwide, in person around Dublin and Wicklow or remotely. Where you are makes no difference to the price or the service."]];
+document.getElementById('trustList').innerHTML=trust.map(([h,p])=>`<div><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join('');
+
+/* Real client reviews go here: [quote, name, business and town, initials]. The section stays hidden while the list is empty. */
+const revs=[];
+if(revs.length)document.getElementById("reviews").hidden=false;
+document.getElementById("revList").innerHTML=revs.map(r=>`<figure class="rev"><div class="stars" aria-label="5 out of 5">★★★★★</div><blockquote>${esc(r[0])}</blockquote><figcaption class="who"><i>${esc(r[3])}</i><div><b>${esc(r[1])}</b><span>${esc(r[2])}</span></div></figcaption></figure>`).join('');
+
+const faq=[
+ ["How much does a website cost?","A starter website is from €650 and a lead-generating website from €1,490. You get the exact price in writing after a short chat, and it doesn't change."],
+ ["How long does it take?","About 2 weeks for a starter site and about 3 weeks for a lead-generating site. It also depends on how quickly the text and photos are ready, and I can help with those."],
+ ["Who owns the website?","You do. The domain, hosting and all logins are in your name from day one."],
+ ["What happens with hosting after the first year?","Renewal is about €120 a year, or we can move the site to your own hosting. You're not tied to me."],
+ ["How many changes can I ask for?","Two full rounds of design changes are included. Small edits in the first month after launch are free."],
+ ["Can I update the site myself?","Yes. I'll show you how to change text, photos and prices. Or just send them to me and I'll make the changes."],
+ ["Do you only work with businesses in Bray and Wicklow?","Not at all. I work with businesses all over Ireland: Dublin, Cork, Galway, Limerick and everywhere in between. Most of the work happens remotely by phone, video call and WhatsApp, and I'm happy to meet in person around Dublin and Wicklow."],
+ ["How does the AI assistant know what to say?","I build it from your own information: prices, opening hours, areas, services and the questions customers usually ask. You check and approve the answers before it goes live, and it hands anything it can't answer over to you."],
+ ["Is the enquiry form GDPR-compliant?","Yes. The form only collects what's needed to reply to you, and I add a privacy notice to every site I build."]];
+document.getElementById('faqList').innerHTML=faq.map(([q,a],i)=>`<details${i===0?' open':''}><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('');
+
+/* Sends enquiries to your email via Web3Forms (free, up to 250 emails a month).
+   1. Go to https://web3forms.com, enter your email and get an Access Key.
+   2. Paste the key below. Your email address never appears in the code. */
+const WEB3FORMS_KEY='82ddf98f-d9e5-436f-a7c0-dfe0c778934e';
+const f=document.getElementById('leadForm'),m=document.getElementById('formMsg'),sendBtn=document.getElementById('f-send');
+const say=(t,bad)=>{m.style.color=bad?'#c2410c':'';m.textContent=t};
+f.addEventListener('submit',async e=>{e.preventDefault();
+  const v=k=>f.elements[k].value.trim();
+  if(!v('name')||(!v('phone')&&!v('email'))){say('Please add your name and a phone number or email so I can reply.',1);return}
+  if(v('email')&&!f.elements.email.checkValidity()){say('Please check your email address.',1);return}
+  if(!WEB3FORMS_KEY){say('This is a demo: the email key hasn\'t been added yet.',1);return}
+  const data={access_key:WEB3FORMS_KEY,subject:'New website enquiry: '+v('name'),from_name:'Website enquiry',
+    Name:v('name'),Phone:v('phone')||'—',Email:v('email')||'—','Business type':v('biz'),Website:v('site')||'—','Needs':v('need'),Message:v('msg')||'—',
+    botcheck:f.elements.botcheck.checked};
+  if(v('email'))data.replyto=v('email');
+  sendBtn.disabled=true;sendBtn.textContent='Sending…';say('');
+  try{
+    const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)});
+    const j=await r.json().catch(()=>({}));
+    if(!r.ok||!j.success)throw new Error(j.message||r.status);
+    f.reset();say('Thanks! Your enquiry has been sent. I\'ll reply within one working day.');
+  }catch(err){say('Sorry, that didn\'t go through. Please email or WhatsApp me instead, the details are on the left.',1)}
+  finally{sendBtn.disabled=false;sendBtn.textContent='Send enquiry'}
+});
+}</script>
+</body>
+</html>
