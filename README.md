@@ -3,7 +3,11 @@
 Static landing page: websites, Google Ads and AI assistants for small businesses in Ireland.
 No build step: plain HTML, CSS and JS.
 
-## Deploy on Cloudflare Pages
+## Deploy on Cloudflare Workers (connected to this repo)
+- `wrangler.jsonc` serves this folder as static assets; `.assetsignore` keeps repo files off the site.
+- Build command: *(leave empty)*. Deploy command: `npx wrangler deploy`.
+
+## Or deploy on Cloudflare Pages
 - Framework preset: **None**
 - Build command: *(leave empty)*
 - Build output directory: `/`
